@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dang
+# 👋 Hi, I'm Hong Dang
 
 🎨 **Creative Technologist** — blending *Design, Code & AI*
 🚀 Building interactive visuals, motion graphics & intelligent systems
